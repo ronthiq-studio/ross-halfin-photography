@@ -1,0 +1,8 @@
+{
+  "name": "ross-halfin",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "start:api": "cd backend && node server.js"
+  }
+}
